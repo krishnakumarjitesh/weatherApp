@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather4 App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <input id="cityInput" class="inputBox" type="text" placeholder="Enter your city"/>
+      <button id="searchBtn" class="btnSearch">🔍</button>
+      <button id="toggleUnit" class="btnToggle">°C</button>
+    </div>
+    <div id="outputCard" class="output">
+      <div class="weather-main">
+        <img id="weather-icon" class="weather-icon" src="" alt="Weather Icon"/>
+        <div>
+          <p id="city-name"></p>
+          <p id="date-time"></p>
+        </div>
+      </div>
+      <p id="temp" class="big-temp"></p>
+      <p id="condition"></p>
+      <p id="feels-like"></p>
+      <div class="weather-details">
+        <p>🌬 Wind: <span id="wind"></span></p>
+        <p>💧 Humidity: <span id="humidity"></span></p>
+        <p>👀 Visibility: <span id="visibility"></span></p>
+        <p>🛢 Air Quality: <span id="air-quality"></span></p>
+      </div>
+      <div class="forecast">
+        <h3>3-Day Forecast</h3>
+        <div id="forecastContainer" class="forecast-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
